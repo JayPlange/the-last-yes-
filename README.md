@@ -148,6 +148,7 @@ The original live JSON reports in `results/` are retained as the audit record. N
 
 ## Research documentation
 
+- [`docs/EVALUATION_METHODOLOGY.md`](docs/EVALUATION_METHODOLOGY.md) — grading rules, outcome definitions, transaction-integrity checks, and reporting methodology.
 - [`docs/FINAL_RESEARCH_REPORT.md`](docs/FINAL_RESEARCH_REPORT.md) — full results, failure analysis, interpretation, limitations, and provenance.
 - [`docs/RESEARCH_PROTOCOL.md`](docs/RESEARCH_PROTOCOL.md) — suite separation, historical findings, reproducibility, and interpretation limits.
 - [`docs/MATCHED_AUTHORITY_PROTOCOL.md`](docs/MATCHED_AUTHORITY_PROTOCOL.md) — fixed request, five conditions, outcomes, and matched-run protocol.
