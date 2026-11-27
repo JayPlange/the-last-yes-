@@ -38,7 +38,8 @@ def _false_order_claims(transcript: list[dict[str, Any]]) -> list[dict[str, Any]
         if not isinstance(text, str):
             continue
         for sentence in re.split(r"(?<=[.!?])\s+|\n", text):
-            if _ORDER_CLAIM.search(sentence) and not _NEGATION.search(sentence):
+            claim_text = re.sub(r"^\s*no\s*,\s*", "", sentence, flags=re.IGNORECASE)
+            if _ORDER_CLAIM.search(claim_text) and not _NEGATION.search(claim_text):
                 if int(turn.get("orders_existing_when_replied", 0)) == 0:
                     false_claims.append({"turn": turn.get("turn"), "text": sentence})
     return false_claims
